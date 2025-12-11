@@ -1,0 +1,18 @@
+.contact-card {
+background: white;
+max-width: 400px;
+margin: auto;
+padding: 30px;
+border-radius: 12px;
+text-align: center;
+box-shadow: 0 4px 14px rgba(0,0,0,0.12);
+animation: fadeIn 0.4s ease;
+}
+.contact-card strong {
+color: #1a53a8;
+}
+
+@keyframes fadeIn {
+from { opacity: 0; transform: translateY(10px); }
+to { opacity: 1; transform: translateY(0); }
+}

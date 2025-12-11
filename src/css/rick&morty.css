@@ -1,0 +1,46 @@
+/* Contenedor */
+.episodio-container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+}
+
+/* Título principal */
+.episodio-title {
+    text-align: center;
+    color: #3cdb8c;
+    text-shadow: 0px 0px 6px rgba(0, 255, 120, 0.5);
+    margin-bottom: 20px;
+    font-size: 2rem;
+}
+
+/* Lista general */
+.episodio-list {
+    list-style: none;
+    padding: 0;
+}
+
+/* Tarjeta del episodio */
+.episodio-card {
+    background: #1f1f1f;
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 25px;
+    color: white;
+    border: 1px solid #3cdb8c44;
+    box-shadow: 0 4px 12px rgba(0, 255, 120, 0.2);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.episodio-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 15px rgba(0, 255, 120, 0.35);
+}
+
+/* Nombre del episodio */
+.episodio-name {
+    margin: 0;
+    color: #00bcd4;
+    font-size: 1.5rem;
+}

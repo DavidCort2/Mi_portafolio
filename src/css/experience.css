@@ -1,0 +1,36 @@
+.experience {
+padding: 20px;
+animation: fadeIn 0.4s ease;
+}
+
+.timeline {
+margin-top: 20px;
+border-left: 4px solid #1a53a8;
+padding-left: 20px;
+}
+
+
+.timeline-item {
+margin-bottom: 20px;
+padding: 10px 20px;
+background: white;
+border-radius: 10px;
+box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+
+.timeline-item h3 {
+margin: 0;
+color: #1a53a8;
+}
+
+
+.timeline-item span {
+font-size: 14px;
+color: #555;
+}
+
+@keyframes fadeIn {
+from { opacity: 0; transform: translateY(10px); }
+to { opacity: 1; transform: translateY(0); }
+}
